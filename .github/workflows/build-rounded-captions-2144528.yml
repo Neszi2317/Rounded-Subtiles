@@ -37,7 +37,7 @@ jobs:
           test -s "$FILE"
           unzip -t "$FILE"
       - name: Keep build artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: rounded-captions-v1.0.0-dev.4-mpp
           path: patches/build/libs/patches-1.0.0-dev.4.mpp

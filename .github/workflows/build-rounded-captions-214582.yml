@@ -48,7 +48,7 @@ jobs:
           unzip -l "$FILE" | grep -F 'RoundedCaptions2146522PatchKt.class'
 
       - name: Keep independent build artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: rounded-captions-youtube-21.46.522-dev6
           path: patches/build/libs/patches-1.0.0-dev.6.mpp
